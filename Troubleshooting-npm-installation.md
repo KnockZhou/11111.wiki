@@ -1,0 +1,1 @@
+Moved to https://fontawesome.com/docs/web/setup/packages#_5-troubleshooting-your-configuration
